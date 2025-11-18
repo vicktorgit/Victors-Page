@@ -1,0 +1,124 @@
+body{
+  overflow-x: hidden;
+  display: flex;
+  flex-direction:column;
+  width:100%;
+}
+
+.header-wrapper{
+  width:100px;
+}
+
+.navbar{
+  display:none;
+}
+.header-wrapper{
+  justify-content: center;
+  column-gap:5px;
+}
+
+/* /* recently added */
+.hero-description-2{
+  position: absolute;
+  top:280px;
+  left:40px;
+  width:240px;
+  height:200px; 
+  padding-left:20px;
+}
+
+
+
+.badge-container{
+margin-top:-10px;
+min-height:28px;
+margin-bottom:10px; 
+}
+
+.article-details h1 a{
+  font-size:0.8rem;
+  font-weight:800px;
+}
+
+
+
+.author-name{
+  font-weight:500;
+  font-size:0.7rem;
+}
+.author-date{
+  font-size:0.7rem;
+}
+
+.author-section img{
+  width:38px;
+  height:auto; 
+}
+
+
+
+.hero-image{
+  min-height:250px;
+}
+.hero-section {
+  position:static;
+}
+.hero-description {
+  position:absolute;
+  width:80%;
+  left:10%;
+  padding:20px;
+  top:300px;
+}
+.hero-description h1 a{
+  font-size:1.5rem;
+  line-height:1.2;
+}
+.blogs-section{
+margin-top:10rem;
+
+}
+.blogs-section h1{
+  text-align: center;
+}
+.single-post{
+  flex-basis:100%;
+}
+
+.posts{
+  margin-top:32px;
+  display:flex;
+  flex-wrap: wrap;
+  gap:20px;
+}
+
+.single-posts{
+  flex-basis:100%;
+  padding:16px;
+}
+
+
+.footer-wrapper {
+  max-width:100%;
+  margin:0;
+  justify-content: center;
+}
+
+.footer-links {
+  flex-direction:column;
+  row-gap:20px;
+}
+
+
+@media screen and (max-width: 812px) and (orientation: landscape) {
+   body {
+    background-color: lightblue;
+  }
+}
+@media screen and (max-width: 600px) and (orientation: landscape) {
+  body{
+    background-color: aqua;
+  }
+}
+
+

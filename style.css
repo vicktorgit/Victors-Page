@@ -416,7 +416,8 @@ Resonsiveness */
        padding: 2rem 3%; 
     }
      .but{
-        margin-left:-9px;
+        margin-top:-15px;
+        margin-left:-20px;
     }
 }
 @media (max-width: 768px){
@@ -446,7 +447,7 @@ Resonsiveness */
     } 
 
     .but{
-        margin-left:-4px;
+        margin-left:-6px;
     }
     .home{
      flex-direction: column;   
@@ -493,10 +494,10 @@ Resonsiveness */
     .contact form .input-box input{
         width:100%;
     }
-     .but{
-        margin-left:-4x;
+    .but{
+        margin-left:-10x;
     }
-  
+
 }
 
 @media (max-width:365px){
@@ -506,7 +507,7 @@ Resonsiveness */
     .about-img img{
         width:90vw;   
     }
-      .but{
+    .but{
         margin-left:-20px;
     }
 }  
